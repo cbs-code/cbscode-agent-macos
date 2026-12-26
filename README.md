@@ -22,10 +22,10 @@ This page is for downloads, help, and reports. It doesn't hold the app's source 
 
 ## Install
 
-1. In the panel, open **Settings › Machines** and select **Add a machine**. Choose **Mac**, then **Download for Mac**.
+1. In the panel, open **Settings › Machines** and go to **Add your own computer or server**. Choose **Mac**, then **Download for Mac**.
 2. Open the file and follow the installer. The app is signed by CBSAlgo Inc. and checked by Apple.
 3. CBSCode appears in the menu bar at the top right of the screen. It sets up its Linux machine, which takes about five minutes.
-4. When its menu says *Not connected yet*, select **Show my key** in the panel. Then choose **Connect to CBSCode…** in the menu and paste the key. The key works once, for 15 minutes.
+4. When its menu says *Not connected yet*, choose **Connect to CBSCode…** in the menu and paste the key from the panel's page. The key works once, for 15 minutes.
 
 You can also download the newest app directly: [CBSCode.pkg](https://get.cbscode.com/CBSCode.pkg). You still need the key from the panel to connect it.
 
