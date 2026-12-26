@@ -1,7 +1,9 @@
-CBSCode agent for macOS
-Copyright 2026 CBSCode
+CBSCode for Mac
+© 2026 CBSAlgo Inc. All rights reserved.
 
-This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+The app includes third-party software, which is licensed under its own licenses:
 
-Third-party software that a release of this product includes, with its license, will be
-listed in this file when the source code is published.
+- Lima, which runs the app's Linux machine. Its license is in the app, at
+  CBSCode.app/Contents/Resources/lima/LICENSE
+- The software in the CBSCode agent. The list, with the text of each license, is inside the app's Linux machine, at
+  /opt/cbscode/agent/current/app/THIRD-PARTY-NOTICES.txt
